@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+models/
+transcripts/
+*.log
+gemini.key
+*.key
+.env
